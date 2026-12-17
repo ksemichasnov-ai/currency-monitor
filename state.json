@@ -4,11 +4,11 @@
   "raif": {
     "USD": {
       "buy": 45.1,
-      "sell": 45.53
+      "sell": 45.55
     },
     "EUR": {
       "buy": 48.1,
-      "sell": 49.15
+      "sell": 49.07
     }
   },
   "comparison_initialized": true,
@@ -25,8 +25,8 @@
   "xchange_post_id": 77491,
   "xchange_post_date": "",
   "spreads": {
-    "USD": -0.33,
-    "EUR": -0.2
+    "USD": -0.35,
+    "EUR": -0.12
   },
   "telegram_update_offset": 249693355,
   "telegram_test_sent": true
