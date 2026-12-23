@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_channel_id": 77886,
+  "last_channel_id": 77892,
   "raif": {
     "USD": {
       "buy": 44.8,
@@ -18,15 +18,15 @@
       "sell": 45.2
     },
     "EUR": {
-      "buy": 48.48,
-      "sell": 48.78
+      "buy": 48.45,
+      "sell": 48.75
     }
   },
-  "xchange_post_id": 77886,
+  "xchange_post_id": 77892,
   "xchange_post_date": "",
   "spreads": {
     "USD": -0.42,
-    "EUR": -0.17
+    "EUR": -0.2
   },
   "telegram_update_offset": 249693355,
   "telegram_test_sent": true
