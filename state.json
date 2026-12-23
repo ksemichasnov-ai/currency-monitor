@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_channel_id": 77920,
+  "last_channel_id": 77921,
   "raif": {
     "USD": {
       "buy": 44.8,
@@ -22,7 +22,7 @@
       "sell": 48.7
     }
   },
-  "xchange_post_id": 77920,
+  "xchange_post_id": 77921,
   "xchange_post_date": "",
   "spreads": {
     "USD": -0.45,
